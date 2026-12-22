@@ -32,7 +32,7 @@ This page gives each system's state in a few lines. The system's own page has th
 | Character | in progress | The persona, a personal fleet, skills, companions, heirs, employee modes; the live 3D creator with hair, skin, marks, 22 garments that fit over each other, cybernetics and gear (CC1 to CC4b); survey charts for the Settler, fuel, repairs and readiness at foreign ports, an Assign key for hired officers (save 97) | Textures for people and clothes (TX3); idles and expression (CC5) | [Factions and characters](Design-Factions-and-characters) |
 | Politics and factions | built | Parties, blocs, notables, civil wars, intrigue (FC1 to FC4) | Nothing | [Factions and characters](Design-Factions-and-characters) |
 | Diplomacy and war | in progress | Treaties, wars, pacts, vassals, federations; a war's consequences shown before it is declared | Federation laws (M18d) and intel levels (M18e) | [Diplomacy and war](Design-Diplomacy-and-war) |
-| Events and the tutorial | in progress | Discovery, hyperspace, archaeology, intrigue and first-contact events (EV0 to EV4); a briefing and first goals (TU1); guided first steps in faction mode (TU2) | The persona kits' guided steps; the plain prose pass, on a track | [Events and crises](Design-Events-and-crises) |
+| Events and the tutorial | in progress | Discovery, hyperspace, archaeology, intrigue and first-contact events (EV0 to EV4); a briefing and first goals (TU1); guided first steps in faction mode (TU2); the events rewritten and the technology descriptions made plainer (`docs/37`) | The persona kits' guided steps | [Events and crises](Design-Events-and-crises) |
 | Crises | built | The marauders with a mid-game return, the Recusants, the Incursion as a war with salvage and truces, the Ravening, the Machine Uprising (`07 D287`) | Nothing recorded beyond the precursor phases | [Events and crises](Design-Events-and-crises) |
 | Precursor powers | in progress | The Recusants, the Automata, the site registry and codex, the precursor threads, the Crossing and the Threshold victory, the powers' AI (PR1 to PR4, PR6, PR7a) (`07 D280`) | PR7b, and PR8, the Otherworlders | [Precursors and the Expanse](Design-Precursors-and-the-expanse) |
 | The Expanse and psionics | designed | Nothing merged | X1 to X5 (`07 D281`) | [Precursors and the Expanse](Design-Precursors-and-the-expanse) |
@@ -55,7 +55,7 @@ The work in hand on 2026-12-22. A track that merged its last piece and has nothi
 | ST | The origins' later phases, now that the persona gaps are merged (`docs/34`) |
 | U | Ways into hyperspace from the map and from a starbase, waiting for their checks; pictures of starbases in the panels; the main menu's launch time and the larger ship view by hand |
 | AN | Hyperspace's look: the medium, the openings, storms and streams (`docs/42`, on a branch). PD2, the sky and the shores, waits for its gate; then the glow of the galaxy's core |
-| EV | The plain rewrite of technology and event text, approved and waiting for its gate; event rows that open in the Log, and a Log kept in saves; then the persona kits' guided steps |
+| EV | Event rows that open in the Log, and a Log kept in saves; story events; a happiness fault; the persona kits' guided steps. The rewritten events and the dig fixes are merged |
 | CC | TX3, people: the creator's better light waits for its gate; the new heads are approved and the rest are being built, with an eye colour setting; then face presets and finer face options (the owner, 2026-12-22); blinking and expressions are being planned |
 | RS | TX0, the texture system: the packing tool and reader (P1) are merged; the game loading packs (P3a) is in testing; then shipping them with the installer. The civil ships and the Void Leviathan, approved in grey and going to paint |
 | C | Scorched earth for Stellar Denial; debt that wears down readiness; Hyperspace Locks shared by allies; how the player's flagship is chosen. Then SP2, the next specialist ships |
@@ -68,7 +68,9 @@ The work in hand on 2026-12-22. A track that merged its last piece and has nothi
 
 **Coming to her for a look**
 - Three saved faces, old beside new.
-- The glow of the galaxy's core, before and after, on the early map.
+- The Milky Way's middle with its gold back, beside today's map.
+- Hyperspace with ice blue roads and the 3D warships in the system view, tested and waiting for her yes to merge.
+- The painted habitat and three belt rocks; whether the other civil ships are painted like the freighter and the Leviathan.
 - The sixteen persona traits drafted in `docs/34 §10`.
 - Hyperspace at its own larger scale, with a clip of a fleet in flight; painted samples for the 3D world; a mock-up of the face presets and options; settlements from the game's own camera.
 - Each upload of the texture pack needs her yes.
